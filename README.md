@@ -1,1 +1,1 @@
-# hackday-compiler
+# Hackday-compiler
